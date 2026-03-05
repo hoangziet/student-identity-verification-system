@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "face-verification"
+version = "0.1.0"
+description = "Antigravity Face Verification Pipeline — VN-Celeb"
+requires-python = ">=3.10"
+dependencies = [
+    # Deep Learning
+    "torch==2.2.2",
+    "torchvision==0.17.2",
+    # Face detection & alignment
+    "facenet-pytorch==2.6.0",
+    # Image processing
+    "opencv-python-headless==4.9.0.80",
+    "Pillow==10.2.0",
+    # Numerical / scientific
+    "numpy==1.26.4",
+    "scikit-learn==1.4.2",
+    # Progress & utilities
+    "tqdm==4.66.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "matplotlib>=3.8",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

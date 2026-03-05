@@ -1,0 +1,35 @@
+# General
+.DS_Store
+.VSCode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project Specific
+data/
+checkpoints/
+checkpoints_*/
+VN-celeb/
+*.log
+*.pt
+*.pth
+train.log
+eval_results.npz
+history.json
+
+# Credentials/Keys
+key.txt
+.env
+
+# Antigravity/Agent artifacts (if any)
+.gemini/
+/tmp/
